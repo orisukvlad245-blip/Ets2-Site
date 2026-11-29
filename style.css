@@ -154,3 +154,76 @@ footer {
     background: #cc6900;
     transform: scale(1.05);
 }
+#interactive {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px auto;
+}
+
+#interactive button {
+    background-color: #ff8500;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#interactive button:hover {
+    background-color: #cc6900;
+}
+
+#factOutput {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+body.light-theme {
+    background-color: #f2f2f2;
+    color: #222222;
+}
+
+body.light-theme #interactive {
+    background-color: #ffffff;
+    color: #222222;
+    border-radius: 12px;
+}
+
+body.light-theme #interactive h2,
+body.light-theme #interactive p {
+    color: #222222;
+}
+
+#newTip {
+    color: #ff8500 !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+body.light-theme section {
+    color: #222222;
+}
+
+body.light-theme section h2,
+body.light-theme section h3,
+body.light-theme section p,
+body.light-theme section li {
+    color: #222222;
+}
+
+body.light-theme .card {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body.light-theme #trucks,
+body.light-theme #requirements {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body.light-theme footer {
+    background-color: #ffffff;
+    color: #222222;
+}
